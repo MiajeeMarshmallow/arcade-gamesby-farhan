@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CYBER_ARCADE_PRO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="game-selector">
+        <button id="tttBtn" class="active" onclick="toggleGame('ttt')">TIC_TAC_TOE_AI</button>
+        <button id="bbBtn" onclick="toggleGame('bb')">BLINKENBALL</button>
+        <button id="snakeBtn" onclick="toggleGame('snake')">DATA_WORM</button>
+    </div>
+
+    <div id="tttSection" class="game-section active">
+        <h1>> TIC_TAC_TOE</h1>
+        <div id="tttStatus">LOG: WAITING_FOR_USER...</div>
+        <div class="board">
+            <div class="cell" onclick="handleTTT(0)" id="c0"></div>
+            <div class="cell" onclick="handleTTT(1)" id="c1"></div>
+            <div class="cell" onclick="handleTTT(2)" id="c2"></div>
+            <div class="cell" onclick="handleTTT(3)" id="c3"></div>
+            <div class="cell" onclick="handleTTT(4)" id="c4"></div>
+            <div class="cell" onclick="handleTTT(5)" id="c5"></div>
+            <div class="cell" onclick="handleTTT(6)" id="c6"></div>
+            <div class="cell" onclick="handleTTT(7)" id="c7"></div>
+            <div class="cell" onclick="handleTTT(8)" id="c8"></div>
+        </div>
+        <button onclick="resetTTT()">REBOOT_SYSTEM</button>
+    </div>
+
+    <div id="bbSection" class="game-section">
+        <h1>> BLINKENBALL</h1>
+        <div id="bbStatus">LEVEL: 1 | SCORE: 0 | LIVES: 3</div>
+        <canvas id="bbCanvas" width="600" height="400"></canvas>
+        <button onclick="initBB()">START_PROTOCOL</button>
+    </div>
+
+    <div id="snakeSection" class="game-section">
+        <h1>> DATA_WORM</h1>
+        <div id="snakeStatus">SCORE: 0</div>
+        <canvas id="snakeCanvas" width="600" height="400"></canvas>
+        <button onclick="initSnake()">START_WORM</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
